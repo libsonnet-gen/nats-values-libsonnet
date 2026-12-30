@@ -1,0 +1,10 @@
+{
+  "description": "nats Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "nats",
+    "repo": "https://nats-io.github.io/k8s/helm/charts",
+    "versionLimit": 4
+  }
+}
